@@ -1,0 +1,10 @@
+__pycache__/
+.env
+.venv/
+venv/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+data/documents/*
+!data/documents/.gitkeep
