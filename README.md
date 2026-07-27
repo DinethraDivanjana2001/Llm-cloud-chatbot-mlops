@@ -1,42 +1,124 @@
-\# AWS Cloud-Native LLM Chatbot with RAG \& MLOps
+# AWS Cloud-Native LLM Chatbot with RAG + MLOps
 
+> **Status**: 🚧 In Development - Phase 1: Foundation & Setup
 
+A production-ready chatbot that answers questions from research papers using **Retrieval-Augmented Generation (RAG)** with local LLMs and AWS deployment.
 
-This project implements a cloud-native chatbot using Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
+## 🎯 Project Goals
 
+- **Modern AI Stack**: LLM-powered Q&A (not classical NLP)
+- **RAG Architecture**: Document-based retrieval with context injection
+- **AWS Deployment**: Free Tier services (EC2, S3, CloudWatch)
+- **MLOps Practices**: CI/CD, monitoring, versioning
+- **Phased Ingestion**: Manual → arXiv API → Automated scheduling
 
+## 🏗️ Architecture
 
-\## Goals
+```
+User Query → FastAPI → RAG Pipeline → Ollama (Phi-3) → Response
+                ↓
+         [Document Store]
+         [Vector DB (FAISS)]
+         [S3 Storage]
+```
 
-\- Build a production-style LLM chatbot
+## 🛠️ Tech Stack
 
-\- Learn end-to-end ML system design
+- **Backend**: FastAPI, Python 3.10+
+- **LLM**: Ollama (Phi-3 / Mistral)
+- **RAG**: LangChain, FAISS
+- **Cloud**: AWS (EC2, S3, CloudWatch, EventBridge)
+- **CI/CD**: GitHub Actions
+- **Containerization**: Docker
 
-\- Deploy using AWS services
+## 📋 Prerequisites
 
-\- Demonstrate MLOps best practices
+- Python 3.10 or higher
+- Ollama installed locally
+- AWS account (Free Tier)
+- Git
 
+## 🚀 Quick Start
 
+### 1. Clone the repository
 
-\## Tech Stack
+```bash
+git clone <repository-url>
+cd Aws-llm-chatbot-rag-mlops
+```
 
-\- Python
+### 2. Set up virtual environment
 
-\- FastAPI
+```bash
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+```
 
-\- LLMs (Phi-3 / Mistral)
+### 3. Install dependencies
 
-\- Vector Database (FAISS)
+```bash
+pip install -r requirements.txt
+```
 
-\- AWS (EC2, Lambda, S3)
+### 4. Configure environment
 
-\- Docker
+```bash
+cp .env.example .env
+# Edit .env with your settings
+```
 
+### 5. Run the API
 
+```bash
+uvicorn api.main:app --reload
+```
 
-\## Status
+Visit `http://localhost:8000/docs` for interactive API documentation.
 
-🚧 Ongoing (Learning-focused build)
+## 📁 Project Structure
 
+```
+Aws-llm-chatbot-rag-mlops/
+├── api/              # FastAPI endpoints
+├── rag/              # RAG pipeline components
+├── llm/              # LLM integration
+├── mlops/            # Cloud & monitoring
+├── deployment/       # Docker & AWS configs
+├── scripts/          # Utility scripts
+├── tests/            # Automated tests
+└── data/             # Sample documents
+```
 
+## 🧪 Testing
 
+```bash
+pytest tests/
+```
+
+## 📚 Documentation
+
+- [Implementation Plan](docs/implementation_plan.md)
+- [Project Structure Explained](docs/project_structure_explained.md)
+
+## 🎓 Learning Objectives
+
+This project demonstrates:
+- ✅ RAG architecture implementation
+- ✅ LLM integration patterns
+- ✅ AWS cloud deployment
+- ✅ MLOps best practices
+- ✅ Production API design
+
+## 📝 License
+
+MIT
+
+## 👤 Author
+
+**Your Name**
+- GitHub: [@yourusername](https://github.com/yourusername)
+- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+
+---
+
+**Note**: This is a learning project built for ML/AI job applications. It demonstrates modern LLM integration, cloud deployment, and MLOps practices.
