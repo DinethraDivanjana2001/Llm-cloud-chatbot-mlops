@@ -43,7 +43,7 @@ User Query → FastAPI → RAG Pipeline → Ollama (Phi-3) → Response
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/DinethraDivanjana2001/cloud-native-research-doc-chatbot-aws.git
 cd Aws-llm-chatbot-rag-mlops
 ```
 
@@ -115,9 +115,9 @@ MIT
 
 ## 👤 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+**Dinethra Rajapaksha**
+- GitHub: [@DinethraDivanjana2001](https://github.com/DinethraDivanjana2001)
+- LinkedIn: [Dinethra Rajapaksha](https://www.linkedin.com/in/dinethra-rajapaksha-7224b3365/)
 
 ---
 
